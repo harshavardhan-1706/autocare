@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #202126;
+  color: #F5F5F5;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #17191D;
+}
+::-webkit-scrollbar-thumb {
+  background: #292B32;
+  border-radius: 4px;
+  border: 1px solid #393B42;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C7F36B;
+}
+
+/* Glass panel */
+.glass-panel {
+  background: rgba(23, 25, 29, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(57, 59, 66, 0.65);
+}
+
+.glass-panel-elevated {
+  background: rgba(41, 43, 50, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(199, 243, 107, 0.18);
+}
+
+.glass-card {
+  background: #17191D;
+  border: 1px solid #393B42;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(199, 243, 107, 0.45);
+  box-shadow: 0 8px 30px -10px rgba(199, 243, 107, 0.15);
+}
+
+/* Radar Pulse Animations */
+@keyframes radar-pulse {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.35;
+  }
+  100% {
+    transform: scale(0.85);
+    opacity: 0.8;
+  }
+}
+
+@keyframes radar-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes float-subtle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-radar-pulse {
+  animation: radar-pulse 4s infinite ease-in-out;
+}
+
+.animate-radar-spin {
+  animation: radar-spin 12s linear infinite;
+}
+
+.animate-float-car {
+  animation: float-subtle 6s ease-in-out infinite;
+}
+
+/* Lime glows */
+.lime-glow-text {
+  text-shadow: 0 0 12px rgba(199, 243, 107, 0.5);
+}
+
+.lime-glow-box {
+  box-shadow: 0 0 25px rgba(199, 243, 107, 0.25);
+}
+
+.lime-glow-strong {
+  box-shadow: 0 0 35px rgba(199, 243, 107, 0.45);
+}
+
+/* Range input styling */
+input[type=range] {
+  accent-color: #C7F36B;
+}
+
+/* Luxury gradient text */
+.gradient-silver-text {
+  background: linear-gradient(180deg, #FFFFFF 0%, #A5A6AC 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-lime-text {
+  background: linear-gradient(135deg, #E6FF94 0%, #C7F36B 60%, #95D625 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
